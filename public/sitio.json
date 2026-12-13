@@ -1,13 +1,13 @@
 {
   "tema": {
-    "color_primario": "#FF0000",
+    "color_primario": "#1E40AF",
     "color_fondo": "#FFFFFF",
     "color_texto": "#111827",
     "color_acento": "#F59E0B",
     "fuente": "Inter"
   },
   "textos": {
-    "titulo": "Entrenadores personales",
+    "titulo": "PowerGym",
     "subtitulo": "Entrena con propósito, alcanza tu mejor versión.",
     "pie": "© 2026 PowerGym. Todos los derechos reservados."
   },
@@ -15,6 +15,6 @@
     "hero": true,
     "galeria": true,
     "contacto": true,
-    "precios": true
+    "precios": false
   }
 }
