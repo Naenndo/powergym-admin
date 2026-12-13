@@ -15,6 +15,6 @@
     "hero": true,
     "galeria": true,
     "contacto": true,
-    "precios": false
+    "precios": true
   }
 }
